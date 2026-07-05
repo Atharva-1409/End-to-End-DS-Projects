@@ -116,17 +116,4 @@ Each project follows a structured workflow:
 
 ---
 
-## 📌 Future Projects
-
-- House Price Prediction
-- Heart Disease Prediction
-- Loan Approval Prediction
-- Customer Churn Prediction
-- Used Car Price Prediction
-- Medical Insurance Cost Prediction
-- Diabetes Prediction
-- Flight Price Prediction
-
----
-
 ## ⭐ If you find this repository useful, consider giving it a star!
