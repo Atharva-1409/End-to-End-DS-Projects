@@ -83,7 +83,6 @@ The dataset contains air quality observations with features such as:
 ## 💾 Saved Files
 
 - `aqi_prediction_model.pkl`
-- `label_encoders.pkl`
 
 ---
 
