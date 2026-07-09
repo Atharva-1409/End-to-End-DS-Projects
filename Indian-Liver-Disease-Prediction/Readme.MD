@@ -88,7 +88,6 @@ Features include:
 ## 💾 Saved Files
 
 - `liver_disease_model.pkl`
-- `gender_encoder.pkl`
 
 ---
 
